@@ -30,6 +30,7 @@ MyDict
 • https://github.com/rootphantomer/Blasting_dictionary [a5源码网源码目录字典]
 • https://github.com/SexyBeast233/SecDictionary [手机号字典]
 • https://github.com/Bo0oM/fuzz.txt [高危敏感目录fuzz-长期维护]
+• https://github.com/RapidDNS/ranked-subdomain-wordlists [RapidDNS 高rank子域名字典]
 
 somd5的字典
 • https://www.somd5.com/download/dict/
